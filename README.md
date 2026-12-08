@@ -4,6 +4,9 @@ Carlos Roberto Cardona Hernández - Grupo 107071_2204_4
 Curso MÉTODOS CUANTITATIVOS Y CUALITATIVOS PARA LOS NEGOCIOS - UNAD - 2026
 
 ## Objetivos
+### General
+
+### Específicos
 
 
 ## Introducción
