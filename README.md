@@ -17,7 +17,9 @@ Para realizar un estudio de la información relacionada con la población afilia
 
 Desde una perspectiva de gestión pública, los problemas más críticos para la población afiliada al régimen subsidiado son: acceso oportuno a servicios especializados, desigualdad territorial en la oferta de salud, sostenibilidad financiera de las EPS e impacto de los determinantes sociales como pobreza e inseguridad alimentaria, siendo especialmente relevante en departamentos como Chocó, La Guajira, Cauca, Amazonas y Vichada.
 
-Se complementa
+A esto se suma que la situación de sistema de salud en Colombia, presenta un daño estructural debido a las recientes decisiones de los gobiernos y exige desafíos para lograr una cobertura y eficiencia óptima, además de los problemas fiscales del país.
+
+
 
 ## Identificar Problemática de Negocio
 
