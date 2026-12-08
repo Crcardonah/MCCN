@@ -1,7 +1,7 @@
 # Fase 4 - Diseño y Construcción de Dashboard de Inteligencia de Negocios
 Carlos Roberto Cardona Hernández - Grupo 107071_2204_4
 
-Curso MÉTODOS CUANTITATIVOS Y CUALITATIVOS PARA LOS NEGOCIOS - UNAD - 2026
+### Curso MÉTODOS CUANTITATIVOS Y CUALITATIVOS PARA LOS NEGOCIOS - UNAD - 2026
 
 ## Objetivos
 ### General
@@ -13,6 +13,10 @@ Desarrollar un trabajo analítico relacionado con una problemática identificada
 - Diseñar indicadores clave, definir estrategias y conclusiones que se generen con fundamento en los datos y herramientas aplicadas en caso práctico de Afiliaciones del Régimen Subsidiado en Salud.
 
 ## Introducción
+Para realizar un estudio de la información relacionada con la población afiliada en el régimen subsidiado, se toma una base de datos del portal www.datos.gov.co, la cual se debe analizar su formato y calidad de datos, con el fin de desarrollar modelos predictivos y extraer con algoritmos de aprendizaje supervisado y redes neuronales para la resolución de problemas de negocio o situaciones sociales.
+
+Desde una perspectiva de gestión pública, los problemas más críticos para la población afiliada al régimen subsidiado son: acceso oportuno a servicios especializados, desigualdad territorial en la oferta de salud, sostenibilidad financiera de las EPS e impacto de los determinantes sociales como pobreza e inseguridad alimentaria, siendo especialmente relevante en departamentos como Chocó, La Guajira, Cauca, Amazonas y Vichada.
+
 
 
 ## Identificar Problemática de Negocio
