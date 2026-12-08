@@ -15,14 +15,15 @@ Desarrollar un trabajo analítico relacionado con una problemática identificada
 ## Introducción
 Para realizar un estudio de la información relacionada con la población afiliada en el régimen subsidiado, se toma una base de datos del portal www.datos.gov.co, la cual se debe analizar su formato y calidad de datos, con el fin de desarrollar modelos predictivos y extraer con algoritmos de aprendizaje supervisado y redes neuronales para la resolución de problemas de negocio o situaciones sociales.
 
-Desde una perspectiva de gestión pública, los problemas más críticos para la población afiliada al régimen subsidiado son: acceso oportuno a servicios especializados, desigualdad territorial en la oferta de salud, sostenibilidad financiera de las EPS e impacto de los determinantes sociales como pobreza e inseguridad alimentaria, siendo especialmente relevante en departamentos como Chocó, La Guajira, Cauca, Amazonas y Vichada.
+Desde una perspectiva de gestión pública, los problemas más críticos para la población afiliada al régimen subsidiado son: acceso oportuno a servicios especializados, desigualdad territorial en la oferta de salud, sostenibilidad financiera de las EPS e impacto de los determinantes sociales como pobreza e inseguridad alimentaria, siendo especialmente relevante en departamentos como Chocó, La Guajira, Cauca, Amazonas y Vichada, que impacta a muchos sectores poblacionales.
 
 A esto se suma que la situación de sistema de salud en Colombia, presenta un daño estructural debido a las recientes decisiones de los gobiernos y exige desafíos para lograr una cobertura y eficiencia óptima, además de los problemas fiscales del país.
 
-
+Como caso práctico se aplican diferentes modelo estadísticos y de machine learning con la ayuda de varias herramientas como Python y Bibliometrix, que permitan generar hallazgos y conclusiones de manera cuantitativa y cualitativa para toma de deciones.
 
 ## Identificar Problemática de Negocio
-
+Se pude identificar que existe un acceso insuficiente, oportuno y de calidad a los servicios de salud para la población afiliada al régimen subsidiado en Colombia, debido a múltiples factores donde habitan los grupos poblacionales más vulnerables, con pobreza multidimensional y las regiones, donde se presentan barreras administrativas en EPS e IPS, insuficiente infraestructura hospitalaria en territorios dispersos, déficit de personal médico y especialistas, limitada implementación de programas de promoción y prevención, 
+Problemas financieros del sistema de salud. 
 
 ## Análisis Bibliométrico (Bibliometrix/Biblioshiny)
 
