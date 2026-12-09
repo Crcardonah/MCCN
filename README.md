@@ -55,7 +55,7 @@ Este aspecto es técnico, pero amplio en temáticas para evaluar un problema con
 
 Se ha creado un archivo de Scopus con sentimientos: https://github.com/Crcardonah/MCCN/blob/main/datos_scopus_con_sentimiento.csv
 
-Igualmente se generó un proceso de análisis por año con los siguientes resultados, con el archivo 
+Igualmente se generó un proceso de análisis por año con los siguientes resultados, con el archivo https://github.com/Crcardonah/MCCN/edit/main/analisis_agrupado_por_anio.csv
 
 *Año 2018*. Con 6 documentos y la principal contribución científica de las publicaciones analizadas consistió en evaluar el impacto financiero, la efectividad y la satisfacción de los esquemas de seguro de salud público y comunitario en distintas poblaciones, subrayando la necesidad de integrar la atención primaria para mitigar la carga de enfermedades crónicas, la pobreza y la exclusión de sectores vulnerables como los pobres urbanos. Metodológicamente, los estudios predominantes se basaron en diseños cuantitativos observacionales, destacando las encuestas transversales a nivel de hogares (*cross-sectional surveys*), el análisis de datos secundarios mediante modelos econométricos y estadísticos avanzados —tales como diferencias en diferencias (*differences-in-differences*), modelos bayesianos de dos etapas (*hurdle models*) y regresiones logísticas o lineales—, así como técnicas de análisis espacial, agrupamiento (*cluster analysis*) y partición recursiva para la priorización y el mapeo de riesgos poblacionales.
 
