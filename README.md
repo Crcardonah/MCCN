@@ -89,7 +89,7 @@ Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad 
 
 ## Diseño de Estrategias de Negocios
 1. Acceso efectivo: Ampliar horarios, fortalecer agendas médicas, implementar jornadas en campo y reducir barreras administrativa, que se evidencia en menores tiempos de espera.
-2. Atención primaria: Fortalecer equipos básicos de salud, prevención, vacunación y seguimiento de enfermedades crónicas, con efecto en la reducción de complicaciones prevenibles.
+2. Atención primaria: Fortalecer equipos básicos de salud, prevención, vacunación y seguimiento de enfermedades crónicas, con efecto en la reducción de complicaciones prevenibles, con historias clínicas completas.
 3. Disponibilidad de medicamentos:	Mejorar inventarios, trazabilidad, distribución y seguimiento de entregas pendientes con impacto en la continuidad de tratamientos.
 4. Calidad asistencial:	Implementar auditorías clínicas, protocolos de seguridad y seguimiento de resultados en salud, mejorando la confianza en el sistema y evaluación de mejor atención.
 5. Equidad territorial:	Desarrollar redes integradas, telemedicina, transporte asistencial y atención diferencial lo que genera resultados en la reducción de brechas urbano-rurales.
