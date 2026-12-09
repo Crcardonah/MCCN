@@ -75,6 +75,8 @@ Igualmente se generó un proceso de análisis por año con los siguientes result
 
 *Año 2026*. Con 6 documentos, cuyas publicaciones científicas convergen en demostrar que los gastos de bolsillo, la insuficiencia de los seguros públicos y los determinantes socioeconómicos, como la inseguridad alimentaria y la falta de apoyo familiar, continúan generando barreras críticas para el acceso equitativo a la salud y profundizan los ciclos de pobreza, afectando desproporcionadamente a poblaciones vulnerables como comunidades rurales, mujeres trabajadoras y niños con necesidades especiales. Metodológicamente, la literatura de este año muestra un predominio claro de diseños cuantitativos y mixtos, destacándose los estudios transversales basados en encuestas demográficas y de salud, análisis de regresión logística multivariada, modelos de datos de panel avanzados (como System GMM y mínimos cuadrados en dos etapas para controlar la endogeneidad), así como la integración de análisis de contenido cualitativo inductivo y la ponderación por probabilidad inversa de puntajes de propensión en cohortes prospectivas multicéntricas.
 
+El archivo de Google Colab con el código LLM en Python está en 
+
 ## Modelar Tendencia con Predictivo - ML 
 
 
