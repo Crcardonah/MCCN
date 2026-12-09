@@ -88,7 +88,12 @@ Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad 
 (https://github.com/Crcardonah/MCCN/blob/main/Fase5_MCCN_CarlosCardona.pbix)
 
 ## Diseño de Estrategias de Negocios
-
+1. Acceso efectivo: Ampliar horarios, fortalecer agendas médicas, implementar jornadas en campo y reducir barreras administrativa, que se evidencia en menores tiempos de espera.
+2. Atención primaria: Fortalecer equipos básicos de salud, prevención, vacunación y seguimiento de enfermedades crónicas, con efecto en la reducción de complicaciones prevenibles.
+3. Disponibilidad de medicamentos:	Mejorar inventarios, trazabilidad, distribución y seguimiento de entregas pendientes con impacto en la continuidad de tratamientos.
+4. Calidad asistencial:	Implementar auditorías clínicas, protocolos de seguridad y seguimiento de resultados en salud, mejorando la confianza en el sistema y evaluación de mejor atención.
+5. Equidad territorial:	Desarrollar redes integradas, telemedicina, transporte asistencial y atención diferencial lo que genera resultados en la reducción de brechas urbano-rurales.
+6. Gestión y transparencia: Fortalecer seguimiento contractual, auditoría financiera, sistemas de información y atención de reclamaciones, con mayor eficiencia y rendición de cuentas con valor agregado a la sociedad y comunidades menos favorecidas.
 
 ## Diseño de Indicadores Clave de Desempeño - KPI
 Se establecen como indicadores algunos que permitan mejorar la atención en calidad y oportunidad de los afiliados y los índices de salubridad.
