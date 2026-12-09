@@ -39,7 +39,7 @@ El documento Word con la información revisada y análisis se observa en:
 https://github.com/Crcardonah/MCCN/blob/main/An%C3%A1lisis%20de%20Informaci%C3%B3n%20en%20Bibliometrix.docx
 
 ## Extraer Sentimientos de Problemática - NLP con BERT
-AL ejecutar el código para LLM se desarrollan interpretaciones mediante la inteligencia artificial con API de gemini, con los siguientes resultados por tema. los archivo generados
+AL ejecutar el código para LLM se desarrollan interpretaciones mediante la inteligencia artificial con API de gemini, con los siguientes resultados por tema. El archivo generado con el análisis está en: 
 
 *BARRERAS DE ADOPCIÓN*. El corpus analizado evidencia empíricamente que las barreras de adopción y acceso a los servicios de salud se estructuran en torno a factores socioeconómicos, demográficos y de aseguramiento, tales como la pertenencia a minorías raciales, la falta de cobertura privada, los altos gastos de bolsillo y la inseguridad alimentaria o habitacional. Estas variables generan disparidades severas en la utilización de tratamientos y incrementan el riesgo de pobreza y complicaciones clínicas. Asimismo, desde una perspectiva conceptual, se postula que el sesgo implícito de los proveedores, el racismo sistémico, la condición migratoria precaria y las fallas en los mecanismos de identificación de pobreza exacerban la exclusión social y limitan la efectividad de las intervenciones sanitarias en poblaciones vulnerables.
 
@@ -53,7 +53,8 @@ Establece este punto que, es necesaria la educación para mejores prácticas y u
 
 Este aspecto es técnico, pero amplio en temáticas para evaluar un problema con variables multidimensionales y multifactorial, pues tiene que realizarse una propuesta de forma integral y donde intervienen muchos actores como gobierno (local y nacional), sociedad y empresa. La solución no es una fórmula mágica, pues en las condiciones económicas, de seguridad e infraestructura que tiene Colombia, tiene un desafío para lograr avances y cambio estructural.
 
-Se ha creado un archivo de Scopus con sentimientos: 
+Se ha creado un archivo de Scopus con sentimientos: https://github.com/Crcardonah/MCCN/blob/main/datos_scopus_con_sentimiento.csv
+
 
 ## Modelar Tendencia con Predictivo - ML 
 
