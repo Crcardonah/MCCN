@@ -53,9 +53,7 @@ Establece este punto que, es necesaria la educación para mejores prácticas y u
 
 Este aspecto es técnico, pero amplio en temáticas para evaluar un problema con variables multidimensionales y multifactorial, pues tiene que realizarse una propuesta de forma integral y donde intervienen muchos actores como gobierno (local y nacional), sociedad y empresa. La solución no es una fórmula mágica, pues en las condiciones económicas, de seguridad e infraestructura que tiene Colombia, tiene un desafío para lograr avances y cambio estructural.
 
-Se ha creado un archivo de Scopus con sentimientos: https://github.com/Crcardonah/MCCN/blob/main/datos_scopus_con_sentimiento.csv
-
-Igualmente se generó un proceso de análisis por año con los siguientes resultados, con el archivo https://github.com/Crcardonah/MCCN/edit/main/analisis_agrupado_por_anio.csv
+Igualmente se generó un proceso de análisis por año con los siguientes resultados, que se puede verificar en el archivo https://github.com/Crcardonah/MCCN/edit/main/analisis_agrupado_por_anio.csv
 
 *Año 2018*. Con 6 documentos y la principal contribución científica de las publicaciones analizadas consistió en evaluar el impacto financiero, la efectividad y la satisfacción de los esquemas de seguro de salud público y comunitario en distintas poblaciones, subrayando la necesidad de integrar la atención primaria para mitigar la carga de enfermedades crónicas, la pobreza y la exclusión de sectores vulnerables como los pobres urbanos. Metodológicamente, los estudios predominantes se basaron en diseños cuantitativos observacionales, destacando las encuestas transversales a nivel de hogares (*cross-sectional surveys*), el análisis de datos secundarios mediante modelos econométricos y estadísticos avanzados —tales como diferencias en diferencias (*differences-in-differences*), modelos bayesianos de dos etapas (*hurdle models*) y regresiones logísticas o lineales—, así como técnicas de análisis espacial, agrupamiento (*cluster analysis*) y partición recursiva para la priorización y el mapeo de riesgos poblacionales.
 
@@ -75,9 +73,11 @@ Igualmente se generó un proceso de análisis por año con los siguientes result
 
 *Año 2026*. Con 6 documentos, cuyas publicaciones científicas convergen en demostrar que los gastos de bolsillo, la insuficiencia de los seguros públicos y los determinantes socioeconómicos, como la inseguridad alimentaria y la falta de apoyo familiar, continúan generando barreras críticas para el acceso equitativo a la salud y profundizan los ciclos de pobreza, afectando desproporcionadamente a poblaciones vulnerables como comunidades rurales, mujeres trabajadoras y niños con necesidades especiales. Metodológicamente, la literatura de este año muestra un predominio claro de diseños cuantitativos y mixtos, destacándose los estudios transversales basados en encuestas demográficas y de salud, análisis de regresión logística multivariada, modelos de datos de panel avanzados (como System GMM y mínimos cuadrados en dos etapas para controlar la endogeneidad), así como la integración de análisis de contenido cualitativo inductivo y la ponderación por probabilidad inversa de puntajes de propensión en cohortes prospectivas multicéntricas.
 
-En nrelación con XXXXXX:::
+En relación con el análisis de sentimiento, en la gráfica se puede observar que los años 2020 y 2022 tienen un lenguaje positivo mayor a los demás años (superior 3,5) y 
 
-El archivo de Google Colab con el código LLM en Python está en https://github.com/Crcardonah/MCCN/blob/main/Fase4_LLM_CarlosCardona.ipynb
+Se ha creado un archivo de Scopus con sentimientos: https://github.com/Crcardonah/MCCN/blob/main/datos_scopus_con_sentimiento.csv
+
+El archivo de Google Colab con el código para LLM con gráficas en Python está en https://github.com/Crcardonah/MCCN/blob/main/Fase4_LLM_CarlosCardona.ipynb
 
 ## Modelar Tendencia con Predictivo - ML 
 
