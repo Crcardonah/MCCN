@@ -82,8 +82,8 @@ El archivo de Google Colab con el código para LLM con gráficas en Python está
 ## Modelar Tendencia con Predictivo - ML 
 
 
-## Tablero de Control Dinámico con LLM e Interpretación
-
+## Tablero de Control Dinámico e Interpretación
+Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad similar entre hombre y mujeres, pero aparece que hay más de 140 mil personas menores de edad que son cabeza de familia, 
 
 (https://github.com/Crcardonah/MCCN/blob/main/Fase5_MCCN_CarlosCardona.pbix)
 
@@ -91,15 +91,24 @@ El archivo de Google Colab con el código para LLM con gráficas en Python está
 
 
 ## Diseño de Indicadores Clave de Desempeño - KPI
+Se establecen como indicadores algunos que permitan mejorar la atención en calidad y oportunidad de los afiliados y los índices de salubridad.
 
+- Disminución periódica (puede ser bimestral o trimestral) de tutelas por atención con diagnóstico básico y especializado, tratamientos y entrega de medicamentos adecuados a la zonas o regiones con población subsidiada según casos con mayores afectaciones. El indicador es 1- (número de tutelas del periodo mes que finalizó (t) por zona geográfica / tutelas del periodo anterior (t-1)), donde se espera que al menos sea un valor positivo diferente de cero en cada medición.
+- Incremento en número de médicos generales y especialistas por zona geográfica por medición periódica (bimestral, trimestral o semestral), en donde debe priorizarse las regiones con mayores afectaciones que cuente con déficit. El indicador es (número total de personal médico del periodo mes que finalizó (t) por zona geográfica / persona médico del periodo anterior (t-1)-1), donde se espera que el porcentaje sea positivo en cada medición mayor a cero.
+- También se refleja con la cantidad de citas médicas realizadas en el período frente a las citas programadas (mensual preferiblemente), donde toda cita debe agendarse. El indicador es (número de citas  o procedimientos realizados del periodo mes que finalizó (t) por zona geográfica / citas o procedimientos programados del mismo periodo), donde la meta es llegar al 100% en cada medición.
+- Incremento en la entrega de medicamentos a pacientes. El indicador es (número de órdenes de medicamentos entregados completos del periodo mes que finalizó (t) por zona geográfica / número de órdenes de medicamentos generados del periodo), donde se espera cumplir con al menos el 95% en cada medición.
+- Por otra parte, los índices de salubridad y morbilidad de cada región debe presentar mejoras, por diferentes rangos de edad, pero con campañas cuando las personas llegan a los centros poblados o se realiza un programa de prevención en cada vivienda. Para esto debe destinarse recursos físicos, económicos y humanos que se verán en la inversión hecha por los distintos órganos o autoridades.
+- El indicador principal podría ser la disminución periódica de personas afiliadas al régimen subsidiado.
 
 ## Conclusiones
 La población del régimen subsidiado convive con condiciones de vulnerabilidad social (pobreza, informalidad laboral, desnutrición, falta de saneamiento básico). Estos factores exacerban la carga de enfermedad, haciendo que requieran una atención integral que el sistema puramente asistencialista no logra resolver de manera oportuna.
 
-
+Es necesario articular los diferentes entes u organizaciones que participan y tomar la información de fuente primaria, para evaluar el desempeño y cruzar bases de datos, con el propósito de mejorar la calidad de vida donde la cantidad de personas afiliadas
 
 ## Recomendaciones
+Deben establecerse los indicadores de atención y  
 
+Realizar una depuración de personas que están en el régimen, pero que pertenezcan a los grupos poblacionales con clasificación en NULL, con Sisbén, desmovilizados sin empleo formal y menores de edad con padres no afiliados, para determinar la pertinencia.
 
 ## Limitaciones
 En la base de datos trabajada se encontraron algunos tipos o campos de información que fue necesario transformar para poder ser analizada, así como otras variables que no aportaban valor agregado o no comprensible (cantidad o estado), así como el campo "nivel del Sisbén", que presenta diferentes categorías algunas no vigentes, pero que con los datos que se cuenta sirve para efectuar el estudio.
@@ -107,7 +116,4 @@ En la base de datos trabajada se encontraron algunos tipos o campos de informaci
 No se tiene conocimiento de los problemas estructurales de fondo y sus alcances, pero es un tema de alta importancia y prioridad, donde las políticas públicas y sus actores vinculados deben corregir.
 
 Debe existir una medición de la calidad y oportunidad de la atención y clasificar por los motivos o fallas para enfocar las soluciones.
-
-
-
 
