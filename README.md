@@ -22,14 +22,14 @@ A esto se suma que la situación de sistema de salud en Colombia, presenta un da
 Como caso práctico se aplican diferentes modelo estadísticos y de machine learning con la ayuda de varias herramientas como Python y Bibliometrix, que permitan generar hallazgos y conclusiones de manera cuantitativa y cualitativa para toma de deciones.
 
 ## Identificar Problemática de Negocio
-Se puede establecer que existe un acceso insuficiente, oportuno y de calidad a los servicios de salud para la población afiliada al régimen subsidiado en Colombia, debido a múltiples factores donde habitan los grupos poblacionales más vulnerables, con pobreza multidimensional y las regiones, donde se presentan barreras administrativas en EPS e IPS, insuficiente infraestructura hospitalaria en territorios geográficos dispersos, déficit de personal médico y especialistas, limitada implementación de programas de promoción y prevención, problemas financieros del sistema de salud. 
+Se puede establecer que existe un acceso insuficiente, no oportuno y de baja calidad a los servicios de salud para la población afiliada al régimen subsidiado en Colombia, debido a múltiples factores donde habitan los grupos poblacionales más vulnerables, con pobreza multidimensional y las regiones, donde se presentan barreras administrativas en EPS e IPS, insuficiente infraestructura hospitalaria en territorios geográficos dispersos, déficit de personal médico y especialistas, limitada implementación de programas de promoción y prevención, problemas financieros del sistema de salud. Es de recordar que esta población presenta baja capacidad de pago y son las personas de régimen contributivo quienes aportan para financiarlo.
 
 En los tableros de Power BI(R) realizados, se pueden encontrar datos que ayudan a comprender la dimensión del problema, pues se observa que existen diferentes grupos de personas que requieren los servicios de salud, ya que la organización administrativa del **régimen subsidiado** requiere atender a más de 1, 3 millones de personas a nivel nacional en las regiones más apartadas, con una red hospitalaria en crisis y unos costos de operación sin control, que incrementan el déficit de recursos humanos, técnicos, físicos, financieros y la sostenibilidad, así como, el tema de los medicamentos. Se concentra en edad productivas como desde 15 hasta los 55 años.
 
-Es posible observar que la mayoría de la población se encuentra en territorio urbanos o cercanos (60%), en contraste, pero no menos importante, en zonas rurales con un 40%, lo que genera mayor desigualdad y acceso, teniendo en cuenta que impacta a todas personas, donde la mayoría (67%) son cabeza de hogar, sin importar género o edad, en calidad de vida y además de los problemas sociales conexos. 
+Es posible observar que la mayoría de la población se encuentra en territorio urbanos o cercanos (60%), en contraste, pero no menos importante, en zonas rurales con un 40%, lo que genera mayor desigualdad y acceso, teniendo en cuenta que impacta a todas personas, donde la mayoría (67%) son cabeza de hogar, sin importar género o edad, en calidad de vida y además de los problemas sociales, de salubridad y económicos conexos. 
 
 ## Análisis Bibliométrico (Bibliometrix/Biblioshiny)
-Para este punto se realiza una búsqueda de literatura en Scopus, con la siguiente cadena
+Para este punto se realiza una búsqueda de literatura en Scopus, con la siguiente cadena 
 
 
 ## Extraer Sentimientos de Problemática - NLP con BERT
