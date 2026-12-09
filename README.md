@@ -82,7 +82,7 @@ El archivo de Google Colab con el código para LLM con gráficas en Python está
 ## Modelar Tendencia con Predictivo - ML 
 
 
-El archivo de Google Colab con el código para ML con los resultados de cada paso en Python está en 
+El archivo de Google Colab con el código para ML con los resultados de cada paso en Python está en https://github.com/Crcardonah/MCCN/blob/main/Fase4_ML_CarlosCardona.ipynb
 
 ## Tablero de Control Dinámico e Interpretación
 Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad similar entre hombre y mujeres, pero aparece que hay más de 140 mil personas menores de edad que son cabeza de familia, 
