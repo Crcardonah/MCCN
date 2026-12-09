@@ -39,8 +39,21 @@ El documento Word con la información revisada y análisis se observa en:
 https://github.com/Crcardonah/MCCN/blob/main/An%C3%A1lisis%20de%20Informaci%C3%B3n%20en%20Bibliometrix.docx
 
 ## Extraer Sentimientos de Problemática - NLP con BERT
+AL ejecutar el código para LLM se desarrollan interpretaciones mediante la inteligencia artificial con API de gemini, con los siguientes resultados por tema. los archivo generados
 
+*BARRERAS DE ADOPCIÓN*. El corpus analizado evidencia empíricamente que las barreras de adopción y acceso a los servicios de salud se estructuran en torno a factores socioeconómicos, demográficos y de aseguramiento, tales como la pertenencia a minorías raciales, la falta de cobertura privada, los altos gastos de bolsillo y la inseguridad alimentaria o habitacional. Estas variables generan disparidades severas en la utilización de tratamientos y incrementan el riesgo de pobreza y complicaciones clínicas. Asimismo, desde una perspectiva conceptual, se postula que el sesgo implícito de los proveedores, el racismo sistémico, la condición migratoria precaria y las fallas en los mecanismos de identificación de pobreza exacerban la exclusión social y limitan la efectividad de las intervenciones sanitarias en poblaciones vulnerables.
 
+Respecto al anterior corpus, podemos inferir que es una problemática que se presenta en todos los países, donde las condiciones de vulnerabilidad y pobreza limitan el acceso a condiciones mínimas y de calidad del servicio médico para una salud de la población con menos recursos y no existe una política clara de los gobiernos.
+
+*APLICACIONES FUTURAS*. Las aplicaciones futuras propuestas en la literatura se centran en el diseño de intervenciones estratégicas multisectoriales que abarquen los determinantes sociales de la salud más allá de la mera provisión de seguros. Se recomienda el despliegue de programas comunitarios y escolares de cribado, el fortalecimiento de los sistemas nacionales de salud pública mediante financiamiento basado en impuestos, y la implementación de marcos analíticos avanzados basados en aprendizaje automático y clases latentes. Estas herramientas metodológicas y políticas buscan optimizar la priorización transparente de servicios, mitigar el absentismo escolar crónico, reducir los gastos catastróficos y dirigir intervenciones preventivas personalizadas hacia perfiles de vulnerabilidad compuesta a nivel de vecindario.
+
+Establece este punto que, es necesaria la educación para mejores prácticas y uso de recursos públicos captados de los estratos mejor remunerados, pero no es claro cómo una mejor educación previene problemas sanitarios, aunque la capacitación de manejo de los vectores y cuidado personal, permite disminuir los eventos de enfermedades y protección de los entornos, así como la seguridad en alimentación sostenible, esto va de la mano con otras políticas sociales como fuentes de empleo y campañas de salud.
+
+*TENDENCIAS CIENTÍFICAS*. La investigación científica actual muestra una marcada tendencia metodológica hacia el uso de diseños complejos, incluyendo modelos de panel dinámico, variables instrumentales, métodos cuasiexperimentales y análisis de clases latentes para cuantificar la causalidad entre la carga financiera y la privación socioeconómica. Temáticamente, la disciplina transita desde las evaluaciones macroeconómicas tradicionales hacia un enfoque interseccional y micro-social. Esto prioriza el análisis del impacto acumulativo de múltiples desventajas estructurales, integrando de manera innovadora los determinantes sociales de la salud, las condiciones laborales, la discapacidad y biomarcadores biológicos avanzados de envejecimiento celular en la evaluación de la equidad sanitaria.
+
+Este aspecto es técnico, pero amplio en temáticas para evaluar un problema con variables multidimensionales y multifactorial, pues tiene que realizarse una propuesta de forma integral y donde intervienen muchos actores como gobierno (local y nacional), sociedad y empresa. La solución no es una fórmula mágica, pues en las condiciones económicas, de seguridad e infraestructura que tiene Colombia, tiene un desafío para lograr avances y cambio estructural.
+
+Se ha creado un archivo de Scopus con sentimientos: 
 
 ## Modelar Tendencia con Predictivo - ML 
 
@@ -71,7 +84,6 @@ No se tiene conocimiento de los problemas estructurales de fondo y sus alcances,
 
 Debe existir una medición de la calidad y oportunidad de la atención y clasificar por los motivos o fallas para enfocar las soluciones.
 
-## Archivos o Anexos
 
 
 
