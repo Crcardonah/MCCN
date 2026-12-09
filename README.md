@@ -1,7 +1,7 @@
 # Fase 4 - Diseño y Construcción de Dashboard de Inteligencia de Negocios
 Carlos Roberto Cardona Hernández - Grupo 107071_2204_4
 
-*** Curso MÉTODOS CUANTITATIVOS Y CUALITATIVOS PARA LOS NEGOCIOS - UNAD - 2026***
+***Curso MÉTODOS CUANTITATIVOS Y CUALITATIVOS PARA LOS NEGOCIOS - UNAD - 2026***
 
 ## Objetivos
 ### General
@@ -29,7 +29,9 @@ En los tableros de Power BI(R) realizados, se pueden encontrar datos que ayudan 
 Es posible observar que la mayoría de la población se encuentra en territorio urbanos o cercanos (60%), en contraste, pero no menos importante, en zonas rurales con un 40%, lo que genera mayor desigualdad y acceso, teniendo en cuenta que impacta a todas personas, donde la mayoría (67%) son cabeza de hogar, sin importar género o edad, en calidad de vida y además de los problemas sociales, de salubridad y económicos conexos. Adicionalmente, se incrementa el mecanismo de presentación de tutelas y congestión del sistema judicial, por el derecho a la vida.
 
 ## Análisis Bibliométrico (Bibliometrix/Biblioshiny)
-Para este punto se realiza una búsqueda de literatura en Scopus, con la siguiente cadena 
+Para este punto se realiza una búsqueda de literatura en Scopus, limitado a temas sociales y de los últimos 9 años (antes de pandemia), con la siguiente cadena:
+*TITLE-ABS-KEY(( "subsidized health" OR "subsidized regime" OR "public health insurance" OR "social health insurance" OR "subsidised health" OR "regimen subsidiado" ) AND ( "social determinants" OR "vulnerable population*" OR poverty OR "social vulnerability" OR "socioeconomic status" OR "marginalized groups" OR "multidimensional social problems" ) AND ( "health status" OR "health outcomes" OR "access to care" OR "healthcare access" OR "health inequalities" OR "morbidity" OR "barriers to healthcare" ))*
+
 
 
 ## Extraer Sentimientos de Problemática - NLP con BERT
