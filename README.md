@@ -33,7 +33,7 @@ Para este punto se realiza una búsqueda de literatura en Scopus, limitado a tem
 
 TITLE-ABS-KEY ( ( "subsidized health" OR "subsidized regime" OR "public health insurance" OR "social health insurance" OR "subsidised health" OR "regimen subsidiado" ) AND ( "social determinants" OR "vulnerable population*" OR poverty OR "social vulnerability" OR "socioeconomic status" OR "marginalized groups" OR "multidimensional social problems" ) AND ( "health status" OR "health outcomes" OR "access to care" OR "healthcare access" OR "health inequalities" OR "morbidity" OR "barriers to healthcare" ) ) AND PUBYEAR > 2017 AND PUBYEAR < 2027 AND ( LIMIT-TO ( SUBJAREA , "SOCI" ) OR LIMIT-TO ( SUBJAREA , "HEAL" ) OR LIMIT-TO ( SUBJAREA , "ENVI" ) OR LIMIT-TO ( SUBJAREA , "ARTS" ) OR LIMIT-TO ( SUBJAREA , "ECON" ) OR LIMIT-TO ( SUBJAREA , "MULT" ) OR LIMIT-TO ( SUBJAREA , "DECI" ) OR LIMIT-TO ( SUBJAREA , "BUSI" ) )
 
-Se hallaron 38 documentos para elaborar el análisis bibliométrico, aunque es más complejo encontrar información en un problema tan particular para el tema que se enfrenta en Colombia, con unos factores muy específicos.
+Se hallaron 38 documentos para elaborar el análisis bibliométrico, aunque es más complejo encontrar información en un problema tan particular para el tema que se enfrenta en Colombia, con unos factores muy específicos. El archivo de Scopus (.csv) es 
 
 El documento Word con la información revisada y análisis se observa en:  
 https://github.com/Crcardonah/MCCN/blob/main/An%C3%A1lisis%20de%20Informaci%C3%B3n%20en%20Bibliometrix.docx
