@@ -82,6 +82,8 @@ El archivo de Google Colab con el código para LLM con gráficas en Python está
 ## Modelar Tendencia con Predictivo - ML 
 
 
+El archivo de Google Colab con el código para ML con los resultados de cada paso en Python está en 
+
 ## Tablero de Control Dinámico e Interpretación
 Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad similar entre hombre y mujeres, pero aparece que hay más de 140 mil personas menores de edad que son cabeza de familia, 
 
@@ -108,10 +110,10 @@ Se establecen como indicadores algunos que permitan mejorar la atención en cali
 ## Conclusiones
 La población del régimen subsidiado convive con condiciones de vulnerabilidad social (pobreza, informalidad laboral, desnutrición, falta de saneamiento básico). Estos factores exacerban la carga de enfermedad, haciendo que requieran una atención integral que el sistema puramente asistencialista no logra resolver de manera oportuna.
 
-Es necesario articular los diferentes entes u organizaciones que participan y tomar la información de fuente primaria, para evaluar el desempeño y cruzar bases de datos, con el propósito de mejorar la calidad de vida donde la cantidad de personas afiliadas
+Es necesario articular los diferentes entes u organizaciones que participan y tomar la información de fuente primaria, para evaluar el desempeño y cruzar bases de datos, con el propósito de mejorar la calidad de vida donde la cantidad de personas afiliadas corresponde a grupos identificados como vulnerables, que requieren estar dentro de un modelo de salud que les permita equidad y servicios oportunos, como garantía social del Estado, para todos los grupos edades y sin discriminación.  
 
 ## Recomendaciones
-Deben establecerse los indicadores de atención y  
+Deben establecerse los indicadores de atención y seguimiento para que se solucionen los problemas estructurales del sistema de salud, orientando los recursos subsidiados a las personas que realmente lo requieren y evitando problemas sociales mayores. Se pueden establecer clústeres de personas para fomentar programas de salud dirigidos a grupos con condiciones específicas y optimizar los escasos recursos o aportes mayores del régimen contributivo. 
 
 Realizar una depuración de personas que están en el régimen, pero que pertenezcan a los grupos poblacionales con clasificación en NULL, con Sisbén, desmovilizados sin empleo formal y menores de edad con padres no afiliados, para determinar la pertinencia.
 
@@ -122,3 +124,4 @@ No se tiene conocimiento de los problemas estructurales de fondo y sus alcances,
 
 Debe existir una medición de la calidad y oportunidad de la atención y clasificar por los motivos o fallas para enfocar las soluciones.
 
+cuál es la problemática de los afiliados a régimen subsidiado en salud y cuáles serían las estrategias para solucionar o mejorar la calidad en Colombia, qué estudios hay recientes?
