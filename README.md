@@ -36,6 +36,7 @@ TITLE-ABS-KEY ( ( "subsidized health" OR "subsidized regime" OR "public health i
 Se hallaron 38 documentos para elaborar el análisis bibliométrico, aunque es más complejo encontrar información en un problema tan particular para el tema que se enfrenta en Colombia, con unos factores muy específicos.
 
 El documento con la información revisada y análisis se observa en:  
+https://github.com/Crcardonah/MCCN/blob/main/An%C3%A1lisis%20de%20Informaci%C3%B3n%20en%20Bibliometrix.docx
 
 ## Extraer Sentimientos de Problemática - NLP con BERT
 
