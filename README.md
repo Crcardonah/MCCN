@@ -41,13 +41,14 @@ https://github.com/Crcardonah/MCCN/blob/main/An%C3%A1lisis%20de%20Informaci%C3%B
 ## Extraer Sentimientos de Problemática - NLP con BERT
 
 
+
 ## Modelar Tendencia con Predictivo - ML 
 
 
 ## Tablero de Control Dinámico con LLM e Interpretación
 
 
-https://dpsco-my.sharepoint.com/:u:/r/personal/carlos_cardona_prosperidadsocial_gov_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcarlos%5Fcardona%5Fprosperidadsocial%5Fgov%5Fco%2FDocuments%2FFase5%5FMCCN%5FCarlosCardona%2Epbix&parent=%2Fpersonal%2Fcarlos%5Fcardona%5Fprosperidadsocial%5Fgov%5Fco%2FDocuments&share=cQpBYoisXNJ9QrVuc9NHBixGEgUDaH61QUuboFb%5FTgC3CJ8YMw
+(https://github.com/Crcardonah/MCCN/blob/main/Fase5_MCCN_CarlosCardona.pbix)
 
 ## Diseño de Estrategias de Negocios
 
