@@ -80,14 +80,16 @@ Se ha creado un archivo de Scopus con sentimientos: https://github.com/Crcardona
 El archivo de Google Colab con el código para LLM con gráficas en Python está en https://github.com/Crcardonah/MCCN/blob/main/Fase4_LLM_CarlosCardona.ipynb
 
 ## Modelar Tendencia con Predictivo - ML 
-
+Se realiza un proceso que contiene todo los modelos de clusterización o agrupamiento y análisis de componentes principales para poder determinar cuál podría ser la causa y predicción de los nuevos afiliados, pues no se define como que ciertas edades, municipios o géneros, son los próximos a ser parte del régimen subsidiado. Es necesario incluir más variables para poder estimar si se presentará una nueva incorporación según los hechos de orden público o naturales que hacen que una persona deba acudir a ser protegido por el Estado en temas de salud.
 
 El archivo de Google Colab con el código para ML con los resultados de cada paso en Python está en https://github.com/Crcardonah/MCCN/blob/main/Fase4_ML_CarlosCardona.ipynb
 
 ## Tablero de Control Dinámico e Interpretación
-Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad similar entre hombre y mujeres, pero aparece que hay más de 140 mil personas menores de edad que son cabeza de familia, 
+Se halla que dentro del más de 1,35 millones de afiliados, existe una cantidad similar entre hombre y mujeres, pero aparece que hay más de 140 mil personas menores de edad que son cabeza de familia. Se podría analizar cuáles son las regiones con mayor crecimiento de afiliados, siempre y cuando exista información por año de vinculación.
 
-(https://github.com/Crcardonah/MCCN/blob/main/Fase5_MCCN_CarlosCardona.pbix)
+Pero gracias al tablero de control se podría identificar los segmentos poblacionales que deben ser atendidos prioritariamente, siempre y cuando se cruce o combine con datos mayores problemas o condiciones de salubridad que indiquen que el problema puede afectar a una mayor población, así como cruzar con datos de baja oferta o falta de infraestructura integral en salud que se convierta en una emergencia sanitaria. 
+
+Se ha creado un Power BI con la base de datos con dos presentaciones que ayudan a visualizar los grupos o elementos sociodemográficos que tiene mayor impacto y que deben priorizarse, como es la población rural (https://github.com/Crcardonah/MCCN/blob/main/Fase5_MCCN_CarlosCardona.pbix)
 
 ## Diseño de Estrategias de Negocios
 1. Acceso efectivo: Ampliar horarios, fortalecer agendas médicas, implementar jornadas en campo y reducir barreras administrativa, que se evidencia en menores tiempos de espera.
@@ -104,13 +106,15 @@ Se establecen como indicadores algunos que permitan mejorar la atención en cali
 - Incremento en número de médicos generales y especialistas por zona geográfica por medición periódica (bimestral, trimestral o semestral), en donde debe priorizarse las regiones con mayores afectaciones que cuente con déficit. El indicador es (número total de personal médico del periodo mes que finalizó (t) por zona geográfica / persona médico del periodo anterior (t-1)-1), donde se espera que el porcentaje sea positivo en cada medición mayor a cero.
 - También se refleja con la cantidad de citas médicas realizadas en el período frente a las citas programadas (mensual preferiblemente), donde toda cita debe agendarse. El indicador es (número de citas  o procedimientos realizados del periodo mes que finalizó (t) por zona geográfica / citas o procedimientos programados del mismo periodo), donde la meta es llegar al 100% en cada medición.
 - Incremento en la entrega de medicamentos a pacientes. El indicador es (número de órdenes de medicamentos entregados completos del periodo mes que finalizó (t) por zona geográfica / número de órdenes de medicamentos generados del periodo), donde se espera cumplir con al menos el 95% en cada medición.
-- Por otra parte, los índices de salubridad y morbilidad de cada región debe presentar mejoras, por diferentes rangos de edad, pero con campañas cuando las personas llegan a los centros poblados o se realiza un programa de prevención en cada vivienda. Para esto debe destinarse recursos físicos, económicos y humanos que se verán en la inversión hecha por los distintos órganos o autoridades.
+- Por otra parte, los índices de salubridad y morbilidad de cada región debe presentar mejoras, por diferentes rangos de edad, pero con campañas cuando las personas llegan a los centros poblados o se realiza un programa de prevención en cada vivienda. Para esto debe destinarse recursos físicos, económicos y humanos que se verán en la inversión hecha por los distintos órganos o autoridades. Esto también podría medirse con cantidad de afiliados atendidos a tiempo sobre el total afiliados, cuyo porcentaje debe llegar al 100% en el período analizado.
 - El indicador principal podría ser la disminución periódica de personas afiliadas al régimen subsidiado.
 
 ## Conclusiones
 La población del régimen subsidiado convive con condiciones de vulnerabilidad social (pobreza, informalidad laboral, desnutrición, falta de saneamiento básico). Estos factores exacerban la carga de enfermedad, haciendo que requieran una atención integral que el sistema puramente asistencialista no logra resolver de manera oportuna.
 
-Es necesario articular los diferentes entes u organizaciones que participan y tomar la información de fuente primaria, para evaluar el desempeño y cruzar bases de datos, con el propósito de mejorar la calidad de vida donde la cantidad de personas afiliadas corresponde a grupos identificados como vulnerables, que requieren estar dentro de un modelo de salud que les permita equidad y servicios oportunos, como garantía social del Estado, para todos los grupos edades y sin discriminación.  
+Es necesario articular los diferentes entes u organizaciones que participan y tomar la información de fuente primaria, para evaluar el desempeño y cruzar bases de datos, con el propósito de mejorar la calidad de vida donde la cantidad de personas afiliadas corresponde a grupos identificados como vulnerables, que requieren estar dentro de un modelo de salud que les permita equidad y servicios oportunos, como garantía social del Estado, para todos los grupos edades y sin discriminación. 
+
+El uso de diferentes herramientas de análisis de datos contribuye a una toma de decisiones fundamentada, siempre y cuando se conozca el negocio, y se realice un diagnóstico de la situación y el entorno. Frente a la base de datos trabajada no se considera confiable estimar si llegarán nuevos afiliados ya que los factores son externos al tipo de población y ubicación, que conlleva a que el Estado deba subsidiar la salud, y eventos que no se controlan en cada entorno del país. 
 
 ## Recomendaciones
 Deben establecerse los indicadores de atención y seguimiento para que se solucionen los problemas estructurales del sistema de salud, orientando los recursos subsidiados a las personas que realmente lo requieren y evitando problemas sociales mayores. Se pueden establecer clústeres de personas para fomentar programas de salud dirigidos a grupos con condiciones específicas y optimizar los escasos recursos o aportes mayores del régimen contributivo. 
@@ -124,4 +128,3 @@ No se tiene conocimiento de los problemas estructurales de fondo y sus alcances,
 
 Debe existir una medición de la calidad y oportunidad de la atención y clasificar por los motivos o fallas para enfocar las soluciones.
 
-cuál es la problemática de los afiliados a régimen subsidiado en salud y cuáles serían las estrategias para solucionar o mejorar la calidad en Colombia, qué estudios hay recientes?
